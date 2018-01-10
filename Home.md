@@ -5,7 +5,7 @@ This is about the project on Social Cohesion. This is a combined effort of User1
 ## Objectives of the Project
 
 ## Functional Elements of the Project
-### Server Side
+### [Server Side](https://github.com/puravnagda/SoCiEtI/wiki/Server-Side-of-SoCiEtI)
 * Uploading bson
 * Parsing the bson
 * Maintaining system logs
