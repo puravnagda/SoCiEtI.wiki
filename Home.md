@@ -1,7 +1,7 @@
 Welcome to the SoCiEtI wiki!
 
-This is about the project on Social Cohesion. This is a combined effort of User1
-
+This is about the project on Social Cohesion. This is a combined effort of [BhavneetKaur Kaberwal](https://github.com/Bhavneetkaurkaberwal), [Meenakshi Dolhare](https://github.com/meenakshidolhare), [Purav Nagda](https://github.com/puravnagda) and [Raj Patel](https://github.com/rajpatel28)
+ 
 ## Objectives of the Project
 
 ## Functional Elements of the Project
