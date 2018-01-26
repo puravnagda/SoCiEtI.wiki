@@ -10,4 +10,4 @@ This is about the project on Social Cohesion. This is a combined effort of [Bhav
 * Parsing the bson 
 * Generate csv
 * Maintaining system logs
-### Client Side
+### [Client Side](https://github.com/puravnagda/SoCiEtI/wiki/Client-Side-of-SoCiEtI)
