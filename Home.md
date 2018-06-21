@@ -4,6 +4,7 @@ This is about the project on Social Cohesion. This is a combined effort of [Bhav
  
 ## Objectives of the Project
 
+
 ## Functional Elements of the Project
 ### [Server Side](https://github.com/puravnagda/SoCiEtI/wiki/Server-Side-of-SoCiEtI)
 * Uploading bson
